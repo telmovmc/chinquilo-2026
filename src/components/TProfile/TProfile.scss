@@ -1,0 +1,23 @@
+.profile {
+  gap: 0;
+
+  &-icon {
+    border-radius: 50%;
+    cursor: pointer;
+
+    & > div {
+      width: 2rem;
+      height: 2rem;
+      background-color: var(--primary);
+      border-radius: inherit;
+
+      &:hover {
+        outline: 0.25rem solid var(--hover-outline);
+      }
+
+      &:active {
+        outline: 0.25rem solid var(--active-outline);
+      }
+    }
+  }
+}

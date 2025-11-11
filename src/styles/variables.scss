@@ -1,0 +1,23 @@
+:root {
+  --primary: #457b9d;
+  --on-primary: #ffffff;
+  --secondary: #1d3557;
+  --on-secondary: #ffffff;
+  --background: #ffffff;
+  --on-background: #353531;
+
+  --hover-outline: rgba(0, 0, 0, 0.1);
+  --active-outline: rgba(0, 0, 0, 0.2);
+  --outline: rgba(69, 123, 157, 0.75);
+
+  --spacing: 1.25rem;
+  --spacing-half: calc(var(--spacing) / 2);
+
+  --max-width: 1240px;
+}
+
+@media (max-width: 1240px) {
+  :root {
+    --max-width: 100%;
+  }
+}

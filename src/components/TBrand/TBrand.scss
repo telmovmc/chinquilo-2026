@@ -1,0 +1,12 @@
+.brand {
+  cursor: pointer;
+
+  &:hover {
+    background-color: var(--hover-outline);
+  }
+
+  img {
+    padding: 0.1rem;
+    max-height: 2rem;
+  }
+}
